@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Two-Pointer", "Two-Pointer.csproj", "{FDFD414B-1B18-4EE4-8810-CDB90C921847}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDFD414B-1B18-4EE4-8810-CDB90C921847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDFD414B-1B18-4EE4-8810-CDB90C921847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDFD414B-1B18-4EE4-8810-CDB90C921847}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDFD414B-1B18-4EE4-8810-CDB90C921847}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3ADA3167-CDA8-47B4-9E23-6F072D9B8222}
+	EndGlobalSection
+EndGlobal
